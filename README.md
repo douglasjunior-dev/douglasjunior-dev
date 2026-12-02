@@ -65,18 +65,18 @@ Projeto desenvolvido durante meus estudos de programação, utilizando funções
 
 ---
 
+
+
 ## Estatísticas do GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=douglasjunior-dev&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=douglasjunior-dev&layout=compact&theme=github_dark&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=douglasjunior-dev&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=douglasjunior-dev&theme=github-dark-blue&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=douglasjunior-dev&theme=github-dark-blue&hide_border=true" width="80%" />
 </p>
 
----
 
 ## Contato
 
