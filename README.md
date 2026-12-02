@@ -1,3 +1,4 @@
+
 # WELCOME
 
 <p align="center">
@@ -22,7 +23,13 @@ Atualmente estou aprendendo Python e lógica de programação, estudando algorit
 
 Gosto de aprender coisas novas, resolver problemas e colocar em prática os conhecimentos adquiridos durante meus estudos.
 
-**Idiomas:** Português (Nativo) | Inglês (Intermediário - B1).
+**Idiomas:**
+- Português — Nativo
+- Inglês — Intermediário (B1)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/English-B1%20Intermediate-0969DA?style=for-the-badge&logo=googletranslate&logoColor=white" />
+</p>
 
 **Objetivo:** Desenvolver minhas habilidades e adquirir experiência na área de tecnologia.
 
@@ -34,12 +41,6 @@ Gosto de aprender coisas novas, resolver problemas e colocar em prática os conh
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
-</p>
-
-**Tecnologias que pretendo aprender**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,html,css,java,mysql" />
 </p>
 
 ---
